@@ -1,0 +1,10 @@
+google-genai>=1.0.0
+langchain-google-genai
+chromadb
+gradio
+duckduckgo-search
+langchain_community
+pypdf
+googletrans
+gTTS
+SpeechRecognition
